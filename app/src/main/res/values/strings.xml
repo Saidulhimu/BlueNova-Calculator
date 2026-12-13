@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">BlueNova</string>
+    <string name="calculator">Calculator</string>
+    <string name="scientific">Scientific</string>
+    <string name="financial">Financial</string>
+    <string name="formula_lab">Formula Lab</string>
+    <string name="currency">Currency</string>
+    <string name="history">History</string>
+    <string name="settings">Settings</string>
+</resources>

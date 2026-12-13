@@ -1,0 +1,8 @@
+{
+  "name": " Remix BlueNova Calculator",
+  "description": "Premium All-in-One Android Calculator featuring scientific computation, financial \u0026 large-number tools, Excel formula lab, and live currency converter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

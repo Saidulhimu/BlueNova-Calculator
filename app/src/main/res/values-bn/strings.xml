@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">ব্লুনোভা</string>
+    <string name="calculator">ক্যালকুলেটর</string>
+    <string name="scientific">বৈজ্ঞানিক</string>
+    <string name="financial">আর্থিক</string>
+    <string name="formula_lab">ফর্মুলা ল্যাব</string>
+    <string name="currency">মুদ্রা রূপান্তর</string>
+    <string name="history">ইতিহাস</string>
+    <string name="settings">সেটিংস</string>
+</resources>
